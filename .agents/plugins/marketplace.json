@@ -1,0 +1,12 @@
+{
+  "name": "xanerix-bridges",
+  "interface": { "displayName": "Xanerix Bridges" },
+  "plugins": [
+    {
+      "name": "cc-codex-bridge",
+      "source": { "source": "local", "path": "./plugins/cc-codex-bridge" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}

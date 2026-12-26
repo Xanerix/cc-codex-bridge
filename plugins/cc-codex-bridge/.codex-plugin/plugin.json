@@ -1,0 +1,14 @@
+{
+  "name": "cc-codex-bridge",
+  "version": "1.0.0",
+  "description": "Exchange messages with running Claude Code sessions on this computer.",
+  "author": { "name": "Xanerix" },
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "CC Codex Bridge",
+    "shortDescription": "与本机 Claude Code 会话双向通信",
+    "defaultPrompt": ["列出本机在线的 Claude Code 会话", "查看当前 Codex 对话的 CC 收件箱"]
+  }
+}

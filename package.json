@@ -1,0 +1,16 @@
+{
+  "name": "cc-codex-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Local Claude Code messaging for Codex desktop and CLI",
+  "type": "module",
+  "engines": {
+    "node": ">=18.18"
+  },
+  "scripts": {
+    "test": "node --test tests/protocol.test.mjs tests/codex.test.mjs",
+    "test:cli": "node tests/cli-smoke.mjs",
+    "plugin:install": "codex plugin marketplace add . && codex plugin add cc-codex-bridge@xanerix-bridges"
+  }
+}
